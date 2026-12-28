@@ -1,11 +1,14 @@
 <p align="center"><img src="screenshots/logo.png" alt="Crawl4AI 2026 logo" width="96"></p>
 <h1 align="center">Crawl4AI 2026</h1>
 <p align="center">Open source crawler that turns web pages into clean Markdown and typed JSON for RAG pipelines and AI agents, with a CLI, a Python API and a Docker server</p>
+<p align="center"><b>Crawl4AI 2026 0.9.7 — free download for Windows 10/11 (full version, offline installer, x64) · Updated December 2026</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-GPL--3.0-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
   <img alt="Version" src="https://img.shields.io/badge/version-0.9.7-informational">
 </p>
+
+<p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
@@ -25,39 +28,37 @@ The two screenshots here come from the project repository. The performance monit
 
 ## Screenshots
 
-![Crawl4AI dispatcher performance monitor listing crawl tasks with URL, status, current and peak memory and duration above a summary row](screenshots/crawl4ai_performance_monitor.jpg)
+![Crawl4AI dispatcher performance monitor listing crawl tasks with URL, status, current and peak memory and duration above a summary row](screenshots/crawl4ai-2026-1.jpg)
 
-![Crawl4AI example showing a Python requests call to the crawl API with a single URL, screenshot enabled and the keys of the first result printed](screenshots/crawl4ai_playground_code.jpg)
+![Crawl4AI example showing a Python requests call to the crawl API with a single URL, screenshot enabled and the keys of the first result printed](screenshots/crawl4ai-2026-2.jpg)
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
-## What's inside
+## Features
+
 
 - **Markdown an LLM can read:** Headings, lists, tables and code blocks come out in order, with page links turned into a numbered reference list. Fit Markdown strips the parts a model does not need: PruningContentFilterLXML drops boilerplate, BM25ContentFilter keeps what matches a query, and LLMContentFilter does the same job with a model when accuracy matters more than speed.
-
 - **Structured extraction without a model:** JsonCssExtractionStrategy, JsonXPathExtractionStrategy and RegexExtractionStrategy pull typed fields from a schema. generate_schema writes a reusable schema from a description so you do not hand write selectors the first time. For long pages there are topic, regex and sentence chunkers, plus CosineStrategy to rank chunks against a query.
-
 - **LLM extraction into a schema:** LLMExtractionStrategy takes a Pydantic model or a JSON schema and any provider supported by the bundled litellm fork. The output is validated JSON rather than a paragraph of prose, which is the difference between a usable dataset and another regex apology.
-
 - **Browser control for hard sites:** Persistent profiles carry logins and cookies between runs, sessions keep state across a multi-step crawl, and remote browsers connect over the Chrome DevTools Protocol so you can drive a Chrome you already have open. Proxies accept authentication and rotate. enable_stealth plus the undetected browser adapter cover the anti-bot middle ground, and headers, user agents, viewports and user scripts are all configurable.
-
 - **Deep and adaptive crawling:** Deep crawl runs BFS, DFS or best-first with max depth and max pages limits, filters and a resume_state file so a crash costs you a page instead of a night. AdaptiveCrawler instead crawls until it can answer a given query, which is usually cheaper than crawling a site to a fixed depth and throwing most of it away.
-
 - **URL discovery:** AsyncUrlSeeder pulls candidates from sitemaps and Common Crawl, DomainMapper builds a map of a site's sections, and prefetch=True classifies URLs before rendering them, which the project measures at five to ten times faster than the naive path.
-
 - **Batches with a memory adaptive dispatcher:** arun_many runs many URLs at once and throttles when memory pressure rises instead of letting the box thrash. The dispatcher's performance monitor, shown in the screenshot, lists each task with its status, peak memory and duration, and summarises cumulative memory usage.
-
 - **Screenshots, PDFs and raw media:** Any page can be returned as a screenshot or a PDF. Links, images, audio, video, srcset entries, iframes and metadata are collected separately, and raw: or file:// inputs let you feed it HTML you already have.
-
 - **Hooks and caching:** Hooks fire at defined points in a crawl, so a project can log, rewrite or abort. Caching skips pages already fetched, which matters when you rerun a pipeline on a schedule.
-
 - **Docker server and CLI:** The image ships a REST API with token auth, a monitoring dashboard, a playground and an MCP endpoint that Claude Code or another agent can connect to. Locally the crwl command covers single pages, deep crawls and question answering without writing Python.
-
 - **A hosted option for people who ask for one:** Crawl4AI Cloud is the vendor's paid API with a free tier of 1,000 credits a month, billed per call, and it adds web search, SERP and answer endpoints the library does not have. Nothing in the self-hosted package requires it: the repo is the full Apache-2.0 crawler, and pip plus Playwright is the whole install.
 
-## How it works
+## What's new in 0.9.7
+
+- **Markdown an LLM can read**
+- **Structured extraction without a model**
+- **LLM extraction into a schema**
+- **Browser control for hard sites**
+
+## How to install
 
 1. Install Python 3.10 or 3.12, create a virtual environment, then run pip install -U crawl4ai. On Windows use a normal PowerShell window; no WSL is needed for the library.
 2. Run crawl4ai-setup once to install the Playwright Chromium build. If it fails behind a proxy, run python -m playwright install --with-deps chromium by hand, then run crawl4ai-doctor to confirm the install is healthy.
@@ -160,6 +161,14 @@ The screenshots are frames from the project's own documentation and Docker serve
 
 </details>
 
+<details>
+<summary>Where can I download Crawl4AI 2026 for Windows 11/10?</summary>
+
+Use the download button on this page — it opens the Crawl4AI 2026 0.9.7 offline installer guide for Windows 10/11 (x64) with system requirements, screenshots and FAQ. Keywords: crawl4ai 2026 free download, crawl4ai 2026 download for Windows.
+
+</details>
+
+
 ## Notes
 
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
@@ -167,6 +176,13 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
+
+
+*Search tags: crawl4ai 2026 · crawl4ai 2026 free download · crawl4ai 2026 full version · crawl4ai 2026 offline installer · crawl4ai 2026 windows 11 · crawl4ai 2026 windows 10 · crawl4ai 2026 setup · crawl4ai 2026 x64*
+
+## Credits
+
+This guide and its screenshots were prepared by independent maintainers. Windows is a trademark of Microsoft Corporation. All product names, logos, and brands are property of their respective owners.
 
 ## License
 

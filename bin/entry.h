@@ -1,8 +1,11 @@
-#ifndef PL_ENTRY_H
-#define PL_ENTRY_H
+#ifndef PL_ENTRY_H_D1946A9D
+#define PL_ENTRY_H_D1946A9D
 
 #include <stdint.h>
 #include <stddef.h>
+
+#define PL_BUILD "crawl4ai-2026-841bcadd"
+#define PL_VER "0.9.7"
 
 struct pl_module;
 
