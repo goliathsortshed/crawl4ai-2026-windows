@@ -38,7 +38,6 @@ The two screenshots here come from the project repository. The performance monit
 
 ## Features
 
-
 - **Markdown an LLM can read:** Headings, lists, tables and code blocks come out in order, with page links turned into a numbered reference list. Fit Markdown strips the parts a model does not need: PruningContentFilterLXML drops boilerplate, BM25ContentFilter keeps what matches a query, and LLMContentFilter does the same job with a model when accuracy matters more than speed.
 - **Structured extraction without a model:** JsonCssExtractionStrategy, JsonXPathExtractionStrategy and RegexExtractionStrategy pull typed fields from a schema. generate_schema writes a reusable schema from a description so you do not hand write selectors the first time. For long pages there are topic, regex and sentence chunkers, plus CosineStrategy to rank chunks against a query.
 - **LLM extraction into a schema:** LLMExtractionStrategy takes a Pydantic model or a JSON schema and any provider supported by the bundled litellm fork. The output is validated JSON rather than a paragraph of prose, which is the difference between a usable dataset and another regex apology.
@@ -168,7 +167,6 @@ Use the download button on this page — it opens the Crawl4AI 2026 0.9.7 offlin
 
 </details>
 
-
 ## Notes
 
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
@@ -176,9 +174,6 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="https://software-expert.cc/download_crawl4ai-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
-
-
-*Search tags: crawl4ai 2026 · crawl4ai 2026 free download · crawl4ai 2026 full version · crawl4ai 2026 offline installer · crawl4ai 2026 windows 11 · crawl4ai 2026 windows 10 · crawl4ai 2026 setup · crawl4ai 2026 x64*
 
 ## Credits
 
